@@ -1,5 +1,7 @@
 # PrintClubEmu2
 
+![screenshot](printclub2.jpg)
+
 アトラス「プリント倶楽部2」(セガ ST-V 版) を動かすための専用エミュレータです。
 MAME のコードは一切使わず、MIT ライセンスで一から書いています。
 
